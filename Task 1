@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satyam | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section id="home">
+      <h1>Hi, I'm Satyam</h1>
+      <p>Developer | Thinker | Storyteller</p>
+      <a href="#contact"><button>Hire Me</button></a>
+    </section>
+  </header>
+
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="images/satyam-bridge.jpg" alt="Profile Photo of Satyam" />
+    <p>
+      I’m Satyam, a learner with a deep interest in Python, Spring Framework, and abstract ideas like automata theory. Whether it's writing clean code or crafting thoughtful stories, I strive to merge logic with empathy.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Python & Data Structures</li>
+      <li>Java | Spring Dependency Injection</li>
+      <li>HTML | CSS | Responsive Design</li>
+      <li>Computational Models (PDA)</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <h3>Library Manager App</h3>
+      <p>Built with Spring — focuses on clean architecture and modular design using IoC principles.</p>
+    </article>
+    <!-- More projects can be added here -->
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>You can download my resume to see a snapshot of my journey:</p>
+    <a href="resume.pdf" download><button>Download Resume</button></a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <p>If you’re interested in working together or just want to chat about ideas:</p>
+    <ul>
+      <li>Email: satyamsingh2286@gmail.com</li>
+      <li>Phone: +91-8881074131</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 — Thoughtfully crafted by Satyam. Powered by curiosity.</p>
+  </footer>
+
+</body>
+</html>
+
